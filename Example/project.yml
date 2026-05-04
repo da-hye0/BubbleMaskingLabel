@@ -1,0 +1,21 @@
+name: MaskingLabelExample
+options:
+  bundleIdPrefix: com.daye
+  deploymentTarget:
+    iOS: "15.0"
+packages:
+  MaskingLabel:
+    path: ../
+targets:
+  MaskingLabelExample:
+    type: application
+    platform: iOS
+    sources:
+      - MaskingLabelExample
+    dependencies:
+      - package: MaskingLabel
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.daye.MaskingLabelExample
+        GENERATE_INFOPLIST_FILE: "YES"
+        INFOPLIST_KEY_UILaunchScreen_Generation: "YES"
