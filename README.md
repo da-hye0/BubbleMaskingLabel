@@ -8,7 +8,8 @@ A UILabel subclass that hides text behind animated bubble particles. Tap to reve
 
 ## Demo
 
-![Demo](Assets/demo.gif)
+![ScreenRecording_05-21-2026 23-29-46_1](https://github.com/user-attachments/assets/dfeaecc0-6066-4fd9-aaea-b5ffa2e07405)
+
 
 ## Installation
 
